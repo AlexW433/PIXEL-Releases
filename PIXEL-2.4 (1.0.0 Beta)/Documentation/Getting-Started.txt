@@ -1,0 +1,20 @@
+PIXEL CROSSHAIR 1.0.0 - GETTING STARTED
+
+1. Delete any old PIXEL download you have.
+2. Extract the PIXEL-Portable folder completely to a folder you choose
+   (for example Desktop or Documents). Do not run it from inside the zip.
+3. Open the PIXEL-Portable folder and double-click PIXEL-Portable.exe.
+   If Windows SmartScreen appears: click "More info" > "Run anyway".
+4. Pick a crosshair:
+   - Presets: Load a built-in preset to start from.
+   - Editor: change shape, color, length, thickness, dot, outline, opacity, and scale.
+5. Save your work:
+   - Apply to Profile saves the current edits into the active profile.
+   - Favorites: save a crosshair you like so you can load it again later.
+6. Show the crosshair over your screen with ALT + C (or the hotkey shown on the Hotkeys page).
+7. Close PIXEL from its window. Your data is kept in the Data folder next to the exe.
+
+Keep the Data folder next to PIXEL-Portable.exe. Move the whole PIXEL-Portable
+folder together if you want to keep your data.
+
+Compatibility depends on the game, display mode, and anti-cheat rules. See README.txt.

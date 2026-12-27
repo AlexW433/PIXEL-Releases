@@ -1,0 +1,20 @@
+PIXEL CROSSHAIR - LICENSE
+
+Copyright (c) 2026 No Signal Studios. All rights reserved.
+
+This beta build of PIXEL Crosshair is provided for personal use, evaluation,
+and testing.
+
+You may:
+- Run PIXEL on your own Windows computers.
+- Keep your own configuration data.
+
+You may not, without written permission from No Signal Studios:
+- Redistribute, sell, or re-host this build or any modified copy.
+- Reverse-engineer, decompile, or modify the application for distribution.
+
+The application is provided "as is", without warranty of any kind. No Signal
+Studios is not liable for damage to data or systems arising from its use.
+
+NOTE FOR THE DEVELOPER: this file was written as a placeholder notice. Review
+and replace it with your final license terms before public distribution.

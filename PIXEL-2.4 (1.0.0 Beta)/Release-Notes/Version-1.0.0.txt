@@ -1,0 +1,24 @@
+PIXEL CROSSHAIR 1.0.0 - RELEASE NOTES (first public beta)
+Developed by No Signal Studios
+Platform: Windows x64
+
+WHAT IS NEW FOR TESTERS
+- First public beta of PIXEL Crosshair in a portable package.
+- Crosshair editor with shape, color, sizes, outline, center dot, rotation, scale,
+  and opacity. Every opacity control uses 0-100 %.
+- Presets, favorites, and profiles, all saved to the Data folder next to the exe.
+- Preset Reset restores that preset's own values.
+- Click-through overlay with ALT + C (changeable on the Hotkeys page).
+- Data protection: unreadable files are backed up before defaults are used.
+
+WHAT TO TEST FIRST
+- Opacity sliders at 0, 10, 25, 50, 75, and 100 %.
+- Favorites: save, close PIXEL, reopen, load.
+- ALT + C, and the overlay over a game.
+
+KNOWN LIMITATIONS
+- Not yet run by hand on a physical Windows PC for this release (see CHANGELOG.txt).
+- Overlay visibility depends on the game and its display mode.
+- No installer yet. The portable package is the release.
+
+See CHANGELOG.txt for the full list and the status of each item.

@@ -1,0 +1,67 @@
+PIXEL CROSSHAIR 1.0.0 - BETA TESTING GUIDE
+
+Thank you for testing PIXEL. Please go through the checklist below and tell us
+what you find. Tick each item that works. Write "problem" next to anything that
+does not.
+
+SETUP
+[ ] Downloaded the PIXEL-Portable package and extracted the whole folder.
+[ ] PIXEL-Portable.exe launches with a double-click.
+[ ] Launch works from a different folder or another drive.
+
+MAIN INTERFACE AND NAVIGATION
+[ ] The window opens, can be moved, resized, minimized, maximized, and closed.
+[ ] Every sidebar item opens its page: Home, Crosshairs, Favorites, Editor,
+    Presets, Profiles, Settings, Hotkeys, About.
+[ ] About shows version 1.0.0.
+
+CROSSHAIR EDITOR
+[ ] Shape, length, thickness, center gap, center dot, and outline change the preview.
+[ ] Color works: HEX box, R/G/B boxes, swatches, and recent colors.
+[ ] Opacity: Crosshair, Outline, Center Dot, Inner Line, and Outer Line sliders
+    each reach 0 %, 10 %, 25 %, 50 %, 75 %, and 100 %. The number box matches the slider.
+[ ] Typed numbers and sliders stay in sync for each size value.
+
+PRESETS
+[ ] Load a built-in preset. Its values appear in the editor.
+[ ] Reset to Default on a preset returns to that preset's own values (not the default crosshair).
+[ ] Save Current as Preset, Duplicate, Rename, and Delete work for your own presets.
+
+FAVORITES
+[ ] Save a favorite. It appears in the list with its name and date.
+[ ] Load a favorite. Every value (color, opacity, sizes, shape) matches what you saved.
+
+PROFILES
+[ ] Create, duplicate, rename, and delete a profile (the Default profile cannot be deleted).
+[ ] Apply to Profile saves your edits. Load Profile brings them back.
+[ ] Export and import a profile (.json).
+
+HOTKEY AND OVERLAY
+[ ] ALT + C shows the crosshair overlay.
+[ ] ALT + C hides it again.
+[ ] The overlay is click-through (you can click the window underneath it).
+[ ] Hotkeys page: record a different hotkey, then reset it to ALT + C.
+
+SETTINGS AND PERSISTENCE
+[ ] Change a setting, close PIXEL, reopen it. The setting is still there.
+[ ] Profiles, favorites, and presets are still there after a restart.
+[ ] Reset All Settings works (use it only if you are happy to lose your settings).
+
+DISPLAYS
+[ ] The window is usable at your screen resolution and display scaling.
+[ ] If you have two monitors, the overlay appears on the right screen.
+
+STABILITY
+[ ] No crashes, freezes, or visual glitches during normal use.
+[ ] Note any error message exactly as it appears.
+
+WHEN YOU REPORT A PROBLEM, PLEASE INCLUDE
+- Windows version (Settings > System > About).
+- Screen resolution and display scaling (Settings > System > Display).
+- Game you tested, if any, and its display mode (windowed, borderless, fullscreen).
+- What you were doing when the problem happened.
+- Steps to reproduce it, one step per line.
+- A screenshot if it helps.
+- The crash.log file from the Data folder, if one exists.
+
+Please do not send personal information such as your name, address, or account details.

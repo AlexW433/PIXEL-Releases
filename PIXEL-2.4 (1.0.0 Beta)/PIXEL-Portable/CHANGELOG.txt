@@ -1,0 +1,74 @@
+PIXEL CROSSHAIR - CHANGELOG
+
+Status labels used below:
+  [TESTED-LOGIC]   Covered by automated tests of the app's logic (no on-screen interaction).
+  [NEEDS TESTING]  Implemented, but not yet checked by hand in the running Windows app.
+  [PLANNED]        Not in this release.
+
+==========================================================================
+VERSION 1.0.0 - first public beta (Windows x64)
+==========================================================================
+
+Packaging
+- Self-contained Windows x64 build. The app is not designed to need a separate
+  .NET install.                                              [NEEDS TESTING on a clean PC]
+- Portable package with a Data folder next to the exe.       [TESTED-LOGIC]
+- Public version 1.0.0, shown in About, the sidebar, the status bar, and the exe properties.
+  Product: PIXEL Crosshair. Company: No Signal Studios.
+
+Crosshair editor
+- Shapes, color (HEX and R/G/B, swatches, recent colors), horizontal and vertical
+  length, thickness, center gap, center dot, outline, rotation, scale.   [NEEDS TESTING]
+- Typed number box and slider for each size value, plus the master Scale.  [NEEDS TESTING]
+- Live preview of the crosshair while editing.                [NEEDS TESTING]
+
+Opacity
+- Crosshair, Outline, Center Dot, Inner Line, and Outer Line opacity all use 0-100 %.
+  Center Gap and Inner Offset sliders also go to 100 (they had been capped at 10).
+                                                              [TESTED-LOGIC for 0/10/25/50/75/100 through apply, profile, preset, favorite, and reload]
+                                                              [NEEDS TESTING on screen]
+
+Presets
+- Built-in presets (Load, Duplicate, Delete, Rename, Save Current as Preset).
+  Built-in presets cannot be changed.                         [TESTED-LOGIC]
+- Reset to Default restores the selected preset's own baseline and keeps that
+  preset selected. Custom presets reset to their saved configuration.  [TESTED-LOGIC]
+
+Favorites
+- Favorites store the full crosshair configuration with name, date created,
+  original preset (if any), and a unique ID.                  [TESTED-LOGIC]
+- Loading a favorite restores every value in the editor.      [TESTED-LOGIC]
+
+Profiles
+- Create, duplicate, rename, delete, load, save to selected, export (.json),
+  and import (.json). The Default profile cannot be deleted.   [TESTED-LOGIC for storage]
+                                                              [NEEDS TESTING in the UI]
+
+Overlay and hotkeys
+- Click-through crosshair overlay.                            [NEEDS TESTING]
+- ALT + C shows or hides the overlay (default hotkey).        [NEEDS TESTING]
+- Hotkeys page: record a new hotkey or reset to ALT + C.      [NEEDS TESTING]
+
+Settings
+- Startup, tray, last-profile, and overlay options on the Settings page.
+                                                              [NEEDS TESTING]
+- Reset All Settings.                                         [NEEDS TESTING]
+- Settings, profiles, favorites, and presets are saved to the Data folder.  [TESTED-LOGIC]
+
+Data safety
+- Unreadable data files are copied to name.json.corrupt-<time>.bak before the app
+  falls back to defaults. Existing user data is not replaced at startup.  [TESTED-LOGIC]
+
+Window
+- Custom title bar with drag, resize, minimize, maximize/restore, and close.  [NEEDS TESTING]
+
+Known issues / limitations
+- The release has not yet been run by hand on a physical Windows PC. Start with the
+  Beta-Testing-Guide checklist.
+- The first launch of the single-file build can be slower than later launches.
+- The .NET runtime unpacks some of its native files to a temporary folder at run
+  time. This is runtime code, not user data.
+- Overlay visibility depends on the game and its display mode.
+
+Planned (not in 1.0.0)
+- Windows installer (see Planned-Releases\Future-Installer.txt).     [PLANNED]

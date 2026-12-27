@@ -1,0 +1,39 @@
+PIXEL CROSSHAIR - INTERNAL DEVELOPMENT HISTORY
+
+This file records internal development builds. Public versioning starts at 1.0.0.
+Internal build numbers are used only for development history.
+
+v1.5 (internal)
+- Typed number boxes plus sliders for every size value, and the master Scale factor.
+
+v2.0 (internal)
+- Accepted design baseline. Green #39FF14 on near-black/charcoal. Build 0 warnings, 0 errors.
+- Test suite: 31 passed.
+
+v2.1 (internal)
+- Fixed the editor slider lookup (logical-tree walk).
+- Clamped and validated values in the editor view-model (including HEX input).
+- Rewrote the overlay renderer. Removed an overlay draw guard. Synced the settings view.
+- Added a text-entry guard for hotkey typing. Removed an unused view-model.
+- Test suite: 44 passed.
+
+v2.2 (internal)
+- Reset restores the selected preset's own baseline. Built-in preset baselines are immutable.
+- Presets and favorites use unique IDs. Favorites store the full configuration
+  with name, date created, and original preset reference.
+- Existing presets and favorites were migrated once. ALT + C behavior unchanged.
+- Test suite: 86 passed. The Windows runtime was not verified in the build environment.
+
+v2.3 (internal)
+- Opacity fix: the slider range was capped at 10 for opacity controls (and for
+  Center Gap and Inner Offset). All opacity controls now use 0-100 %.
+- Test suite: 100 passed.
+
+v2.4 (internal) - release preparation for 1.0.0
+- Public metadata (product, company, description, file description, icon, copyright).
+- Public version 1.0.0 shown in About and the sidebar.
+- Portable Data folder next to the exe, with fallback to %LocalAppData%\PIXEL.
+- Unreadable data files are copied to *.corrupt-<time>.bak before defaults are used.
+- Test suite: 111 passed (including the new portable and corrupt-file tests).
+- Self-contained single-file x64 publish.
+- No Windows UI run was performed in the build environment. See CHANGELOG.txt.

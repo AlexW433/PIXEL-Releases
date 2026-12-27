@@ -1,0 +1,25 @@
+PIXEL CROSSHAIR - FUTURE INSTALLER PLAN
+
+STATUS
+The Windows installer is planned for a future release. It is NOT part of 1.0.0.
+There is no PIXEL-Installer.exe yet. The portable package is the current release.
+
+PIXEL INSTALLER (planned)
+A traditional Windows installation wizard with:
+- Installation folder selection.
+- Optional desktop shortcut.
+- Start menu shortcut.
+- Application registration with Windows (Apps list).
+- Uninstaller.
+- Correct version information (1.0.0 and later).
+- Optional "Launch PIXEL" after installation.
+
+PIXEL PORTABLE (current release)
+A standalone application package that runs from an extracted folder without
+installation. Your data is stored in the Data folder next to the exe.
+The portable version is the current release target.
+
+OPEN ITEMS BEFORE THE INSTALLER
+- Decide where installed user data should live (portable and installed builds may differ).
+- Choose the installer tool and signing approach. Unsigned installers trigger SmartScreen warnings.
+- Test install, upgrade from the portable build, and uninstall on clean Windows machines.

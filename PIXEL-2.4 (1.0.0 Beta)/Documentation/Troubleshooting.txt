@@ -1,0 +1,32 @@
+PIXEL CROSSHAIR 1.0.0 - TROUBLESHOOTING
+
+PIXEL does not start / SmartScreen blocks it
+- Extract the whole folder first. Do not run from inside the zip.
+- SmartScreen: click "More info" > "Run anyway".
+- Make sure the folder is not read-only (for example, inside Program Files).
+
+The app starts but does not remember my settings
+- Check that the Data folder next to PIXEL-Portable.exe exists and is writable.
+- If the folder cannot be written, PIXEL uses %LocalAppData%\PIXEL.
+
+A profile, favorite, or preset disappeared
+- Look in the Data folder for files named like "profiles.json.corrupt-...bak".
+  PIXEL keeps a copy of a file it could not read before it resets to defaults.
+- Copy a backup back to its original name (for example profiles.json) to restore it.
+  Close PIXEL first.
+
+ALT + C does nothing
+- Another program may already use the hotkey. Change it on the Hotkeys page.
+- Make sure the overlay is enabled in Settings.
+- Some full-screen games hide overlays. Try borderless windowed mode.
+
+The overlay is not visible over a game
+- Overlay visibility depends on the game and its display mode.
+- Some anti-cheat software may block overlays. Check the game's rules first.
+
+The window looks wrong at my screen size or scaling
+- Note your resolution and display scaling (Settings > System > Display) and report it.
+
+Crash or error message
+- Note what you were doing and the steps to repeat it.
+- Look for crash.log in the Data folder and attach it to your report.
